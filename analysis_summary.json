@@ -1,0 +1,19 @@
+{
+  "rows": 400,
+  "numeric_columns": 8,
+  "missing_numeric_cells_before": 160,
+  "missing_numeric_cells_after_mean": 0,
+  "missing_numeric_cells_after_interpolation": 0,
+  "zscore_detected_total_feature_flags": 17,
+  "modified_zscore_detected_total_feature_flags": 16,
+  "zscore_capped_total_feature_flags": 17,
+  "modified_zscore_capped_total_feature_flags": 16,
+  "attendance_mean_before": 75.1563157894737,
+  "attendance_mean_after_modified_zscore_capping": 75.10037894736843,
+  "attendance_std_before": 12.081322382374955,
+  "attendance_std_after_modified_zscore_capping": 9.582552711987738,
+  "attendance_min_before": 5.0,
+  "attendance_max_before": 160.0,
+  "attendance_min_after": 45.351764052631616,
+  "attendance_max_after": 104.96086752631578
+}
